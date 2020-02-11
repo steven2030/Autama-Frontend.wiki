@@ -1,1 +1,1 @@
-Welcome to the MatchAI-Front wiki!
+Welcome to the Autama-Frontend wiki!
